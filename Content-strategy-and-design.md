@@ -1,5 +1,3 @@
-# Content Strategy and Design
-
 Content strategy refers to the planning, creation, publication, and maintenance of all types of digital content—text, links, tags, images, video, etc. Ensuring content is useful and usable, is well structured, and easily found is vital to improving the user experience of accessing benefits. Our content strategy focuses on creating clear and useful content that guides users in every step of the process. 
 
 ### Content in Alpha includes:
