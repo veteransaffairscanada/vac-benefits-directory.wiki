@@ -84,6 +84,7 @@ Gather feedback from front-line staff on their usage of the application and iden
 **Audience**
 
 Participants: Case manager, Veteran Service Agents, NCCN Analysts
+
 Facilitators: Service Excellence, Stiff/CORI, Online Services/Thinking Big
 
 **Methods**
