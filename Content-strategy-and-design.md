@@ -94,7 +94,7 @@ Facilitators: Service Excellence, Stiff/CORI, Online Services/Thinking Big
 
 **Outcomes**
 
-Identify accuracy issues with benefits data and content (possible misleading etc.)
-Generated ideas for plain language content 
-Generated ideas for possible improvements to usability and usefulness of product
-Capacity building (training new facilitators)
+* Identify accuracy issues with benefits data and content (possible misleading etc.)
+* Generated ideas for plain language content 
+* Generated ideas for possible improvements to usability and usefulness of product
+* Capacity building (training new facilitators)
